@@ -1,0 +1,7 @@
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+include = ["avito_rank/**/*.py", "solution/**/*.py", "experiments/**/*.py", "scripts/**/*.py", "tests/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]

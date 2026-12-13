@@ -1,0 +1,18 @@
+{
+  "recipe": "../frozen.json",
+  "pairs": 979632,
+  "searches": 29368,
+  "verified_top10_positions": 287393,
+  "searches_with_top10_order_different_from_r2": 23875,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "sha256": {
+    "frozen.json": "302997eb158439fbecf38120af60d98208da8c8ed84b858277b62a3b68ef54fc",
+    "candidate/submission.csv": "2939871725e6ada0977f4517e17a2565c377ec3eb8be057f423749da40814b0d",
+    "candidate/submission-top10.txt": "b9ac09a946ba3fa8550e084c2335548e2eeb39fe968557a590838d64d7aa565d"
+  },
+  "stepik": {
+    "submitted": false,
+    "ndcg_at_10": null,
+    "r2_ndcg_at_10": 0.29559992
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "baselines": {
+    "2": {
+      "ndcg": 0.29715551510735344,
+      "stress_ndcg": 0.2916816401745837
+    },
+    "3": {
+      "ndcg": 0.2838638630679177,
+      "stress_ndcg": 0.2792695647987708
+    }
+  },
+  "trials": [
+    {
+      "id": 0,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30454964497409887,
+          "stress_ndcg": 0.3007338840612006
+        },
+        "3": {
+          "ndcg": 0.2921403602585179,
+          "stress_ndcg": 0.2878942782818631
+        }
+      }
+    },
+    {
+      "id": 0,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30437672799568566,
+          "stress_ndcg": 0.2992428117653925
+        },
+        "3": {
+          "ndcg": 0.294178200774801,
+          "stress_ndcg": 0.2901300499785841
+        }
+      }
+    },
+    {
+      "id": 0,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3023789448274448,
+          "stress_ndcg": 0.29768131755313276
+        },
+        "3": {
+          "ndcg": 0.29142634352208147,
+          "stress_ndcg": 0.28895556280380424
+        }
+      }
+    },
+    {
+      "id": 0,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2988552838811387,
+          "stress_ndcg": 0.2968508755977236
+        },
+        "3": {
+          "ndcg": 0.29125765703870504,
+          "stress_ndcg": 0.2887097509290913
+        }
+      }
+    },
+    {
+      "id": 1,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3036236990159327,
+          "stress_ndcg": 0.2996681010645628
+        },
+        "3": {
+          "ndcg": 0.2896342439751915,
+          "stress_ndcg": 0.2850259762734097
+        }
+      }
+    },
+    {
+      "id": 1,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3016853615939429,
+          "stress_ndcg": 0.29762709010371435
+        },
+        "3": {
+          "ndcg": 0.287607328162151,
+          "stress_ndcg": 0.2836645062929794
+        }
+      }
+    },
+    {
+      "id": 1,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30023226578611556,
+          "stress_ndcg": 0.2970062738855896
+        },
+        "3": {
+          "ndcg": 0.28668569281639156,
+          "stress_ndcg": 0.28328147514189445
+        }
+      }
+    },
+    {
+      "id": 1,
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2962296033233824,
+          "stress_ndcg": 0.29349804782372474
+        },
+        "3": {
+          "ndcg": 0.28462918703179213,
+          "stress_ndcg": 0.28149156856623053
+        }
+      }
+    },
+    {
+      "id": 2,
+      "recipe": {
+        "kind": "regression",
+        "text": "basic",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2995692546348051,
+          "stress_ndcg": 0.2933086644835239
+        },
+        "3": {
+          "ndcg": 0.2835614034564717,
+          "stress_ndcg": 0.2797589080237824
+        }
+      }
+    },
+    {
+      "id": 2,
+      "recipe": {
+        "kind": "regression",
+        "text": "basic",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2992269793223812,
+          "stress_ndcg": 0.2926002711334302
+        },
+        "3": {
+          "ndcg": 0.2846780354636671,
+          "stress_ndcg": 0.28068470737050405
+        }
+      }
+    },
+    {
+      "id": 2,
+      "recipe": {
+        "kind": "regression",
+        "text": "basic",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.29827892328952166,
+          "stress_ndcg": 0.29402144167194477
+        },
+        "3": {
+          "ndcg": 0.2842956824226267,
+          "stress_ndcg": 0.2800242593269841
+        }
+      }
+    },
+    {
+      "id": 2,
+      "recipe": {
+        "kind": "regression",
+        "text": "basic",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.29633296830016786,
+          "stress_ndcg": 0.29239685575368823
+        },
+        "3": {
+          "ndcg": 0.28385599167175385,
+          "stress_ndcg": 0.2797589929892321
+        }
+      }
+    },
+    {
+      "id": 3,
+      "recipe": {
+        "kind": "raw",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30255403895466143,
+          "stress_ndcg": 0.29858528125975237
+        },
+        "3": {
+          "ndcg": 0.293704707652385,
+          "stress_ndcg": 0.28851202613522836
+        }
+      }
+    },
+    {
+      "id": 3,
+      "recipe": {
+        "kind": "raw",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3040913936390397,
+          "stress_ndcg": 0.2985218628736893
+        },
+        "3": {
+          "ndcg": 0.29390514291853015,
+          "stress_ndcg": 0.28910867190760914
+        }
+      }
+    },
+    {
+      "id": 3,
+      "recipe": {
+        "kind": "raw",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3014996095477862,
+          "stress_ndcg": 0.2967079070865325
+        },
+        "3": {
+          "ndcg": 0.2926033358928696,
+          "stress_ndcg": 0.2880830827916098
+        }
+      }
+    },
+    {
+      "id": 3,
+      "recipe": {
+        "kind": "raw",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2991955538886485,
+          "stress_ndcg": 0.2937898248642576
+        },
+        "3": {
+          "ndcg": 0.29111054880583276,
+          "stress_ndcg": 0.2886878658498532
+        }
+      }
+    },
+    {
+      "id": 4,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3034973961874326,
+          "stress_ndcg": 0.2994415655213593
+        },
+        "3": {
+          "ndcg": 0.2940513936641524,
+          "stress_ndcg": 0.29046419765368164
+        }
+      }
+    },
+    {
+      "id": 4,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3030812303653734,
+          "stress_ndcg": 0.29793993751497316
+        },
+        "3": {
+          "ndcg": 0.29411300646409505,
+          "stress_ndcg": 0.2908615931494371
+        }
+      }
+    },
+    {
+      "id": 4,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3039288390139859,
+          "stress_ndcg": 0.2981386108685677
+        },
+        "3": {
+          "ndcg": 0.2935300112791912,
+          "stress_ndcg": 0.28923114419018686
+        }
+      }
+    },
+    {
+      "id": 4,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "full",
+        "active_only": false,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30185273536712154,
+          "stress_ndcg": 0.29743916762061107
+        },
+        "3": {
+          "ndcg": 0.29266189033724616,
+          "stress_ndcg": 0.28701187658639343
+        }
+      }
+    },
+    {
+      "id": 5,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3032974207285598,
+          "stress_ndcg": 0.29757264858051713
+        },
+        "3": {
+          "ndcg": 0.2913315127132527,
+          "stress_ndcg": 0.28658736575313315
+        }
+      }
+    },
+    {
+      "id": 5,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30237771209706854,
+          "stress_ndcg": 0.29686330395580196
+        },
+        "3": {
+          "ndcg": 0.2915932126703159,
+          "stress_ndcg": 0.2854383851448245
+        }
+      }
+    },
+    {
+      "id": 5,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2998143564363745,
+          "stress_ndcg": 0.29508476631279246
+        },
+        "3": {
+          "ndcg": 0.29061761330536623,
+          "stress_ndcg": 0.28435395473402597
+        }
+      }
+    },
+    {
+      "id": 5,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2976935990135246,
+          "stress_ndcg": 0.2932690044283695
+        },
+        "3": {
+          "ndcg": 0.28981801015684927,
+          "stress_ndcg": 0.28426509107852116
+        }
+      }
+    },
+    {
+      "id": 6,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "robust",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3072922737502927,
+          "stress_ndcg": 0.3023847053189262
+        },
+        "3": {
+          "ndcg": 0.29335926067581025,
+          "stress_ndcg": 0.2891891085326211
+        }
+      }
+    },
+    {
+      "id": 6,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "robust",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30473108947764277,
+          "stress_ndcg": 0.2995529666507749
+        },
+        "3": {
+          "ndcg": 0.2942204122934978,
+          "stress_ndcg": 0.2904732158741217
+        }
+      }
+    },
+    {
+      "id": 6,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "robust",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30435580306478904,
+          "stress_ndcg": 0.2997888922417591
+        },
+        "3": {
+          "ndcg": 0.29323251221181823,
+          "stress_ndcg": 0.2894406248485485
+        }
+      }
+    },
+    {
+      "id": 6,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "robust",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3028080287330955,
+          "stress_ndcg": 0.29827536968979806
+        },
+        "3": {
+          "ndcg": 0.2933783026835188,
+          "stress_ndcg": 0.28808838355205885
+        }
+      }
+    },
+    {
+      "id": 7,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "none",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2958523542938717,
+          "stress_ndcg": 0.2958523542938717
+        },
+        "3": {
+          "ndcg": 0.28163488666098635,
+          "stress_ndcg": 0.28163488666098635
+        }
+      }
+    },
+    {
+      "id": 7,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "none",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2944622594300156,
+          "stress_ndcg": 0.2944622594300156
+        },
+        "3": {
+          "ndcg": 0.2811129049137861,
+          "stress_ndcg": 0.2811129049137861
+        }
+      }
+    },
+    {
+      "id": 7,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "none",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2941556161370383,
+          "stress_ndcg": 0.2941556161370383
+        },
+        "3": {
+          "ndcg": 0.2812192033034213,
+          "stress_ndcg": 0.2812192033034213
+        }
+      }
+    },
+    {
+      "id": 7,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "none",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2908940314050857,
+          "stress_ndcg": 0.2908940314050857
+        },
+        "3": {
+          "ndcg": 0.2796478194313889,
+          "stress_ndcg": 0.2796478194313889
+        }
+      }
+    },
+    {
+      "id": 8,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "basic",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.29915818502018837,
+          "stress_ndcg": 0.2934523090176181
+        },
+        "3": {
+          "ndcg": 0.28437836030038965,
+          "stress_ndcg": 0.2799288905604546
+        }
+      }
+    },
+    {
+      "id": 8,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "basic",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2996181938274749,
+          "stress_ndcg": 0.2951406828370821
+        },
+        "3": {
+          "ndcg": 0.2832070892559295,
+          "stress_ndcg": 0.2789500369297931
+        }
+      }
+    },
+    {
+      "id": 8,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "basic",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.29737477764120007,
+          "stress_ndcg": 0.2927231204507427
+        },
+        "3": {
+          "ndcg": 0.28224079460861534,
+          "stress_ndcg": 0.27830831034790454
+        }
+      }
+    },
+    {
+      "id": 8,
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "basic",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2942102618898893,
+          "stress_ndcg": 0.2885959161676117
+        },
+        "3": {
+          "ndcg": 0.2825748555172935,
+          "stress_ndcg": 0.2772463267104661
+        }
+      }
+    },
+    {
+      "id": 9,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.3022012249411001,
+          "stress_ndcg": 0.2954024675790354
+        },
+        "3": {
+          "ndcg": 0.28952710782608915,
+          "stress_ndcg": 0.28347765394450203
+        }
+      }
+    },
+    {
+      "id": 9,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.30147156476481507,
+          "stress_ndcg": 0.294126687640703
+        },
+        "3": {
+          "ndcg": 0.2868080494228962,
+          "stress_ndcg": 0.2815802391334003
+        }
+      }
+    },
+    {
+      "id": 9,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2973789371069882,
+          "stress_ndcg": 0.29105350485392906
+        },
+        "3": {
+          "ndcg": 0.28465233371890175,
+          "stress_ndcg": 0.2802011516588689
+        }
+      }
+    },
+    {
+      "id": 9,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2921454709249371,
+          "stress_ndcg": 0.28710628640887237
+        },
+        "3": {
+          "ndcg": 0.28247398363905946,
+          "stress_ndcg": 0.27824488456716534
+        }
+      }
+    },
+    {
+      "id": 10,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 80
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.29720294696402944,
+          "stress_ndcg": 0.2914718287358178
+        },
+        "3": {
+          "ndcg": 0.2859287857861439,
+          "stress_ndcg": 0.28119015315411916
+        }
+      }
+    },
+    {
+      "id": 10,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 160
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2930994644537658,
+          "stress_ndcg": 0.2872985221634314
+        },
+        "3": {
+          "ndcg": 0.2846124504557493,
+          "stress_ndcg": 0.27985809261087524
+        }
+      }
+    },
+    {
+      "id": 10,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 280
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.2885469890841291,
+          "stress_ndcg": 0.2825079939764909
+        },
+        "3": {
+          "ndcg": 0.2811063243819807,
+          "stress_ndcg": 0.27737184358609424
+        }
+      }
+    },
+    {
+      "id": 10,
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "extended",
+        "active_only": true,
+        "leaves": 63,
+        "trees": 450
+      },
+      "days": {
+        "2": {
+          "ndcg": 0.28201214036469846,
+          "stress_ndcg": 0.27732036491922474
+        },
+        "3": {
+          "ndcg": 0.2789552968922705,
+          "stress_ndcg": 0.273454735907878
+        }
+      }
+    }
+  ],
+  "finalists": [
+    {
+      "recipe": {
+        "kind": "blend",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "components": [
+          {
+            "kind": "cross_entropy",
+            "text": "rich",
+            "history": "robust",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 80
+          },
+          {
+            "kind": "raw",
+            "text": "rich",
+            "history": "full",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 160
+          }
+        ]
+      },
+      "days": {
+        "2": 0.30713152967628504,
+        "3": 0.2953871661697037
+      }
+    },
+    {
+      "recipe": {
+        "kind": "blend",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "components": [
+          {
+            "kind": "cross_entropy",
+            "text": "rich",
+            "history": "robust",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 80
+          },
+          {
+            "kind": "regression",
+            "text": "rich",
+            "history": "full",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 160
+          }
+        ]
+      },
+      "days": {
+        "2": 0.3074944021023501,
+        "3": 0.29483866598925246
+      }
+    },
+    {
+      "recipe": {
+        "kind": "blend",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "components": [
+          {
+            "kind": "regression",
+            "text": "rich",
+            "history": "full",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 160
+          },
+          {
+            "kind": "raw",
+            "text": "rich",
+            "history": "full",
+            "active_only": true,
+            "leaves": 31,
+            "trees": 160
+          }
+        ]
+      },
+      "days": {
+        "2": 0.3064279925500234,
+        "3": 0.29487406122651516
+      }
+    },
+    {
+      "recipe": {
+        "kind": "cross_entropy",
+        "text": "rich",
+        "history": "robust",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": 0.3072922737502927,
+        "3": 0.29335926067581025
+      }
+    },
+    {
+      "recipe": {
+        "kind": "regression",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": 0.30437672799568566,
+        "3": 0.294178200774801
+      }
+    },
+    {
+      "recipe": {
+        "kind": "raw",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 160
+      },
+      "days": {
+        "2": 0.3040913936390397,
+        "3": 0.29390514291853015
+      }
+    },
+    {
+      "recipe": {
+        "kind": "ranker",
+        "text": "rich",
+        "history": "full",
+        "active_only": true,
+        "leaves": 31,
+        "trees": 80
+      },
+      "days": {
+        "2": 0.3022012249411001,
+        "3": 0.28952710782608915
+      }
+    }
+  ]
+}

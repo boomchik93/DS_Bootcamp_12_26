@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+.ruff_cache/
+/outputs/
+
+/data/train.csv.gz
+/data/test.csv.gz
+/data/sample_submission.csv

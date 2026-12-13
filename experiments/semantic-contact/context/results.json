@@ -1,0 +1,427 @@
+{
+  "promoted": false,
+  "controls": [
+    {
+      "train_days": [
+        0,
+        1,
+        2
+      ],
+      "day": 4,
+      "observed": {
+        "reference": {
+          "ndcg": 0.2973754673416693,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5551601423487544,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.2973754673416693,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.35022730389666584,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.3012784134708398,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27663167468672983,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "all_items_new": {
+            "searches": 1941,
+            "ndcg": 0.32806722667363974,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "candidate": {
+          "ndcg": 0.29795235598927317,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5658362989323843,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.29795235598927317,
+            "delta_vs_original": 0.0005768886476038638,
+            "ci95_vs_original": [
+              -0.0006669192982917274,
+              0.0018943852070351069
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.3539468663732029,
+            "delta_vs_original": 0.003719562476537043,
+            "ci95_vs_original": [
+              -0.001874123746991535,
+              0.009916379085691644
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.3022878126422425,
+            "delta_vs_original": 0.001009399171402762,
+            "ci95_vs_original": [
+              -0.00037322939469110764,
+              0.0023529146337561277
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27490981046154667,
+            "delta_vs_original": -0.0017218642251831731,
+            "ci95_vs_original": [
+              -0.004586089959664692,
+              0.00155672899664098
+            ]
+          },
+          "all_items_new": {
+            "searches": 1941,
+            "ndcg": 0.3306673165929884,
+            "delta_vs_original": 0.0026000899193486097,
+            "ci95_vs_original": [
+              6.180972698013113e-05,
+              0.005256855231243216
+            ]
+          }
+        }
+      },
+      "thinned_history": {
+        "reference": {
+          "ndcg": 0.2939971255704736,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5516014234875445,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.2939971255704736,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.34614188923661005,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.29749370409571296,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27541313862092864,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "all_items_new": {
+            "searches": 1941,
+            "ndcg": 0.32592342862229484,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "candidate": {
+          "ndcg": 0.29388545747130546,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5587188612099644,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.29388545747130546,
+            "delta_vs_original": -0.00011166809916809346,
+            "ci95_vs_original": [
+              -0.0013194147451165497,
+              0.0012259282385408132
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.34736464461154004,
+            "delta_vs_original": 0.0012227553749300287,
+            "ci95_vs_original": [
+              -0.0029855144542087087,
+              0.005439835905265607
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.2975040610492455,
+            "delta_vs_original": 1.0356953532499985e-05,
+            "ci95_vs_original": [
+              -0.001487993478602994,
+              0.0014447260357261724
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27465291881026993,
+            "delta_vs_original": -0.0007602198106587105,
+            "ci95_vs_original": [
+              -0.00364275396564094,
+              0.0025204752675550414
+            ]
+          },
+          "all_items_new": {
+            "searches": 1941,
+            "ndcg": 0.3264293956958441,
+            "delta_vs_original": 0.0005059670735492571,
+            "ci95_vs_original": [
+              -0.0018665279023756776,
+              0.002955706648941063
+            ]
+          }
+        }
+      }
+    },
+    {
+      "train_days": [
+        0
+      ],
+      "day": 4,
+      "observed": {
+        "reference": {
+          "ndcg": 0.2960417962174974,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5587188612099644,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.2960417962174974,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.34312856799071473,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.29906493331040596,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.2799741060810512,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "all_items_new": {
+            "searches": 3476,
+            "ndcg": 0.30771734500384407,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "candidate": {
+          "ndcg": 0.29704362763247666,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5658362989323843,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.29704362763247666,
+            "delta_vs_original": 0.0010018314149793169,
+            "ci95_vs_original": [
+              -0.000488595746577542,
+              0.0024556029186073624
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.34480237007904896,
+            "delta_vs_original": 0.0016738020883342152,
+            "ci95_vs_original": [
+              -0.005128022720168097,
+              0.00846499241081816
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.3005755102291052,
+            "delta_vs_original": 0.0015105769186992669,
+            "ci95_vs_original": [
+              -3.5986053179576706e-05,
+              0.0031142687630826313
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.2782720028543442,
+            "delta_vs_original": -0.0017021032267069713,
+            "ci95_vs_original": [
+              -0.005504154958337264,
+              0.001823107363234083
+            ]
+          },
+          "all_items_new": {
+            "searches": 3476,
+            "ndcg": 0.3091668930864954,
+            "delta_vs_original": 0.0014495480826513434,
+            "ci95_vs_original": [
+              -0.00046754237896307104,
+              0.0034796566484608937
+            ]
+          }
+        }
+      },
+      "thinned_history": {
+        "reference": {
+          "ndcg": 0.2925630430869901,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5622775800711743,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.2925630430869901,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.33876419830692894,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.2951644247617489,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27873694344542865,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          },
+          "all_items_new": {
+            "searches": 3476,
+            "ndcg": 0.3043472943861402,
+            "delta_vs_original": 0.0,
+            "ci95_vs_original": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "candidate": {
+          "ndcg": 0.29311796072905116,
+          "searches": 6397,
+          "contact_hit_at_10": 0.5551601423487544,
+          "overall": {
+            "searches": 6397,
+            "ndcg": 0.29311796072905116,
+            "delta_vs_original": 0.0005549176420610621,
+            "ci95_vs_original": [
+              -0.0008973202445208526,
+              0.001956194605947717
+            ]
+          },
+          "contact": {
+            "searches": 281,
+            "ndcg": 0.33505911377303194,
+            "delta_vs_original": -0.0037050845338970242,
+            "ci95_vs_original": [
+              -0.010862049895462649,
+              0.0024651001912503363
+            ]
+          },
+          "has_history": {
+            "searches": 5384,
+            "ndcg": 0.2958489610595774,
+            "delta_vs_original": 0.0006845362978285035,
+            "ci95_vs_original": [
+              -0.0009497602135157042,
+              0.002342947539870064
+            ]
+          },
+          "no_history": {
+            "searches": 1013,
+            "ndcg": 0.27860295008783326,
+            "delta_vs_original": -0.00013399335759530957,
+            "ci95_vs_original": [
+              -0.003923765711875985,
+              0.0032712543387199006
+            ]
+          },
+          "all_items_new": {
+            "searches": 3476,
+            "ndcg": 0.30547789438555817,
+            "delta_vs_original": 0.0011305999994179908,
+            "ci95_vs_original": [
+              -0.0009005502536165496,
+              0.0031068831361041973
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

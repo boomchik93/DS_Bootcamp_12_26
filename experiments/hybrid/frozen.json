@@ -1,0 +1,21 @@
+{
+  "kind": "hybrid",
+  "components": [
+    {"kind": "cross_entropy", "text": "rich", "history": "robust", "active_only": true, "leaves": 31, "trees": 80},
+    {"kind": "raw", "text": "rich", "history": "full", "active_only": true, "leaves": 31, "trees": 160}
+  ],
+  "seeds": [42, 123],
+  "neural_weight": 0.5,
+  "cat_weight": 0.25,
+  "catboost": {
+    "iterations": 150,
+    "depth": 6,
+    "learning_rate": 0.075,
+    "loss_function": "CrossEntropy",
+    "l2_leaf_reg": 4,
+    "thread_count": 4,
+    "random_seed": 42,
+    "allow_writing_files": false,
+    "verbose": false
+  }
+}

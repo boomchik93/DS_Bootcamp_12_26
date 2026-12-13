@@ -1,0 +1,853 @@
+[
+  {
+    "train_days": [
+      0
+    ],
+    "day": 2,
+    "pctr": 0.281074877695988,
+    "lexical": 0.2792502766928069,
+    "observed": {
+      "original": {
+        "ndcg": 0.29715551510735344,
+        "searches": 5958,
+        "contact_hit_at_10": 0.6056338028169014,
+        "overall": {
+          "searches": 5958,
+          "ndcg": 0.29715551510735344,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 284,
+          "ndcg": 0.3641103022577986,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5072,
+          "ndcg": 0.29966263214042044,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 886,
+          "ndcg": 0.2828032604891639,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 3331,
+          "ndcg": 0.30446182290202173,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.30713152967628504,
+        "searches": 5958,
+        "contact_hit_at_10": 0.6056338028169014,
+        "overall": {
+          "searches": 5958,
+          "ndcg": 0.30713152967628504,
+          "delta_vs_original": 0.009976014568931563,
+          "ci95_vs_original": [
+            0.005752055736509718,
+            0.014039538943581812
+          ]
+        },
+        "contact": {
+          "searches": 284,
+          "ndcg": 0.385903569049428,
+          "delta_vs_original": 0.021793266791629445,
+          "ci95_vs_original": [
+            0.004250935852123658,
+            0.03997199434100128
+          ]
+        },
+        "has_history": {
+          "searches": 5072,
+          "ndcg": 0.3099297582589156,
+          "delta_vs_original": 0.010267126118495139,
+          "ci95_vs_original": [
+            0.0055910444411659535,
+            0.01504895668557779
+          ]
+        },
+        "no_history": {
+          "searches": 886,
+          "ndcg": 0.29111277643576317,
+          "delta_vs_original": 0.00830951594659923,
+          "ci95_vs_original": [
+            -0.001226998476098401,
+            0.01891323325881614
+          ]
+        },
+        "all_items_new": {
+          "searches": 3331,
+          "ndcg": 0.31257606648824543,
+          "delta_vs_original": 0.008114243586223736,
+          "ci95_vs_original": [
+            0.0019895162725917766,
+            0.014675375168798117
+          ]
+        }
+      }
+    },
+    "thinned_history": {
+      "original": {
+        "ndcg": 0.2916816401745837,
+        "searches": 5958,
+        "contact_hit_at_10": 0.5880281690140845,
+        "overall": {
+          "searches": 5958,
+          "ndcg": 0.2916816401745837,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 284,
+          "ndcg": 0.3602755006186,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5072,
+          "ndcg": 0.2932301792419938,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 886,
+          "ndcg": 0.28281686573902576,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 3331,
+          "ndcg": 0.2977659241265872,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.3027607805336748,
+        "searches": 5958,
+        "contact_hit_at_10": 0.5950704225352113,
+        "overall": {
+          "searches": 5958,
+          "ndcg": 0.3027607805336748,
+          "delta_vs_original": 0.01107914035909105,
+          "ci95_vs_original": [
+            0.007150019985301988,
+            0.015506113630659329
+          ]
+        },
+        "contact": {
+          "searches": 284,
+          "ndcg": 0.3768469920077567,
+          "delta_vs_original": 0.016571491389156735,
+          "ci95_vs_original": [
+            -0.00021113290072283716,
+            0.034539449563395504
+          ]
+        },
+        "has_history": {
+          "searches": 5072,
+          "ndcg": 0.3046296581864013,
+          "delta_vs_original": 0.011399478944407434,
+          "ci95_vs_original": [
+            0.0070147005495119485,
+            0.015880535406000252
+          ]
+        },
+        "no_history": {
+          "searches": 886,
+          "ndcg": 0.2920621942417683,
+          "delta_vs_original": 0.00924532850274262,
+          "ci95_vs_original": [
+            -0.0009588050401144435,
+            0.01990196585658216
+          ]
+        },
+        "all_items_new": {
+          "searches": 3331,
+          "ndcg": 0.30751127613109364,
+          "delta_vs_original": 0.009745352004506394,
+          "ci95_vs_original": [
+            0.003934205183619342,
+            0.01561997513078399
+          ]
+        }
+      }
+    }
+  },
+  {
+    "train_days": [
+      0,
+      1
+    ],
+    "day": 3,
+    "pctr": 0.2620607044391585,
+    "lexical": 0.27172209846165757,
+    "observed": {
+      "original": {
+        "ndcg": 0.2838638630679177,
+        "searches": 5938,
+        "contact_hit_at_10": 0.6016597510373444,
+        "overall": {
+          "searches": 5938,
+          "ndcg": 0.2838638630679177,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 241,
+          "ndcg": 0.35551068895569304,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5011,
+          "ndcg": 0.28803511450132013,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 927,
+          "ndcg": 0.2613157067218771,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 2379,
+          "ndcg": 0.29522916630337664,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2953871661697037,
+        "searches": 5938,
+        "contact_hit_at_10": 0.6390041493775933,
+        "overall": {
+          "searches": 5938,
+          "ndcg": 0.2953871661697037,
+          "delta_vs_original": 0.011523303101785995,
+          "ci95_vs_original": [
+            0.007451378460703518,
+            0.015722190250231447
+          ]
+        },
+        "contact": {
+          "searches": 241,
+          "ndcg": 0.381878062025578,
+          "delta_vs_original": 0.026367373069885014,
+          "ci95_vs_original": [
+            0.005359902717169432,
+            0.047305567677026164
+          ]
+        },
+        "has_history": {
+          "searches": 5011,
+          "ndcg": 0.30074752802687077,
+          "delta_vs_original": 0.012712413525550605,
+          "ci95_vs_original": [
+            0.007998784292455546,
+            0.016954686199642438
+          ]
+        },
+        "no_history": {
+          "searches": 927,
+          "ndcg": 0.26641114322875,
+          "delta_vs_original": 0.00509543650687286,
+          "ci95_vs_original": [
+            -0.00445122587006584,
+            0.014482427590667089
+          ]
+        },
+        "all_items_new": {
+          "searches": 2379,
+          "ndcg": 0.30689398597442885,
+          "delta_vs_original": 0.011664819671052203,
+          "ci95_vs_original": [
+            0.0054164325500905405,
+            0.018769121594351203
+          ]
+        }
+      }
+    },
+    "thinned_history": {
+      "original": {
+        "ndcg": 0.2792695647987708,
+        "searches": 5938,
+        "contact_hit_at_10": 0.5850622406639004,
+        "overall": {
+          "searches": 5938,
+          "ndcg": 0.2792695647987708,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 241,
+          "ndcg": 0.3440759752742582,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5011,
+          "ndcg": 0.28260440013547516,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 927,
+          "ndcg": 0.2612427472451291,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 2379,
+          "ndcg": 0.2936297672671751,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2907318085080643,
+        "searches": 5938,
+        "contact_hit_at_10": 0.6265560165975104,
+        "overall": {
+          "searches": 5938,
+          "ndcg": 0.2907318085080643,
+          "delta_vs_original": 0.011462243709293538,
+          "ci95_vs_original": [
+            0.007446444928681662,
+            0.015622314982829021
+          ]
+        },
+        "contact": {
+          "searches": 241,
+          "ndcg": 0.3738776808555058,
+          "delta_vs_original": 0.02980170558124761,
+          "ci95_vs_original": [
+            0.007816677290246815,
+            0.05174473651472952
+          ]
+        },
+        "has_history": {
+          "searches": 5011,
+          "ndcg": 0.2951419153948103,
+          "delta_vs_original": 0.012537515259335063,
+          "ci95_vs_original": [
+            0.00808975542603629,
+            0.017018492397815565
+          ]
+        },
+        "no_history": {
+          "searches": 927,
+          "ndcg": 0.26689249285597805,
+          "delta_vs_original": 0.005649745610849006,
+          "ci95_vs_original": [
+            -0.003988174534420443,
+            0.014871647258062861
+          ]
+        },
+        "all_items_new": {
+          "searches": 2379,
+          "ndcg": 0.3020997369102613,
+          "delta_vs_original": 0.008469969643086305,
+          "ci95_vs_original": [
+            0.0015789370956519476,
+            0.015295684928919372
+          ]
+        }
+      }
+    }
+  },
+  {
+    "train_days": [
+      0,
+      1,
+      2
+    ],
+    "day": 4,
+    "pctr": 0.2635636164993221,
+    "lexical": 0.27160834998748207,
+    "observed": {
+      "original": {
+        "ndcg": 0.28705334984242215,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5516014234875445,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.28705334984242215,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.3380384642044209,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.2909500128843934,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.2663429512067128,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 1941,
+          "ndcg": 0.3200620981639905,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2973754673416693,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5551601423487544,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2973754673416693,
+          "delta_vs_original": 0.010322117499247245,
+          "ci95_vs_original": [
+            0.006438325509232899,
+            0.013853718429650169
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.35022730389666584,
+          "delta_vs_original": 0.01218883969224494,
+          "ci95_vs_original": [
+            -0.006812037371275605,
+            0.032115390653674254
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.3012784134708398,
+          "delta_vs_original": 0.010328400586446386,
+          "ci95_vs_original": [
+            0.005876207950259293,
+            0.0146699631892361
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.27663167468672983,
+          "delta_vs_original": 0.01028872348001706,
+          "ci95_vs_original": [
+            0.0009508255793030172,
+            0.018994252849766236
+          ]
+        },
+        "all_items_new": {
+          "searches": 1941,
+          "ndcg": 0.32806722667363974,
+          "delta_vs_original": 0.008005128509649299,
+          "ci95_vs_original": [
+            0.0005894024899523046,
+            0.015025086071130572
+          ]
+        }
+      }
+    },
+    "thinned_history": {
+      "original": {
+        "ndcg": 0.2841827872249051,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5373665480427047,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2841827872249051,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.33084370756581477,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.2875456474463523,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.26630950051979957,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 1941,
+          "ndcg": 0.3156953838560522,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2939971255704736,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5516014234875445,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2939971255704736,
+          "delta_vs_original": 0.009814338345568455,
+          "ci95_vs_original": [
+            0.005893992502189767,
+            0.013447536268760416
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.34614188923661005,
+          "delta_vs_original": 0.015298181670795238,
+          "ci95_vs_original": [
+            -0.0026137806030599067,
+            0.03428396181483282
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.29749370409571296,
+          "delta_vs_original": 0.009948056649360631,
+          "ci95_vs_original": [
+            0.0057163275340019176,
+            0.01392925706222203
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.27541313862092864,
+          "delta_vs_original": 0.009103638101129088,
+          "ci95_vs_original": [
+            0.00016780773397534447,
+            0.018222761937313
+          ]
+        },
+        "all_items_new": {
+          "searches": 1941,
+          "ndcg": 0.32592342862229484,
+          "delta_vs_original": 0.010228044766242641,
+          "ci95_vs_original": [
+            0.002410152739082718,
+            0.017847495433236625
+          ]
+        }
+      }
+    }
+  },
+  {
+    "train_days": [
+      0
+    ],
+    "day": 4,
+    "pctr": 0.2635636164993221,
+    "lexical": 0.27160834998748207,
+    "observed": {
+      "original": {
+        "ndcg": 0.2837022966792518,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5587188612099644,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2837022966792518,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.3352637166413371,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.28686062073403135,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.26691610051840925,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 3476,
+          "ndcg": 0.29651290072163733,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2960417962174974,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5587188612099644,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2960417962174974,
+          "delta_vs_original": 0.012339499538245554,
+          "ci95_vs_original": [
+            0.008289983317665811,
+            0.016704913746506317
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.34312856799071473,
+          "delta_vs_original": 0.007864851349377687,
+          "ci95_vs_original": [
+            -0.010685795611579296,
+            0.028119928054365747
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.29906493331040596,
+          "delta_vs_original": 0.012204312576374545,
+          "ci95_vs_original": [
+            0.007546263234940201,
+            0.01712075864393081
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.2799741060810512,
+          "delta_vs_original": 0.01305800556264192,
+          "ci95_vs_original": [
+            0.0034760528412036053,
+            0.022779902406904123
+          ]
+        },
+        "all_items_new": {
+          "searches": 3476,
+          "ndcg": 0.30771734500384407,
+          "delta_vs_original": 0.011204444282206785,
+          "ci95_vs_original": [
+            0.004751460379912096,
+            0.0169174718123708
+          ]
+        }
+      }
+    },
+    "thinned_history": {
+      "original": {
+        "ndcg": 0.2797419149599755,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5480427046263345,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2797419149599755,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.3339278157070752,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.2822031706878132,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.26666057158517015,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_items_new": {
+          "searches": 3476,
+          "ndcg": 0.29442948925170764,
+          "delta_vs_original": 0.0,
+          "ci95_vs_original": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "candidate": {
+        "ndcg": 0.2925630430869901,
+        "searches": 6397,
+        "contact_hit_at_10": 0.5622775800711743,
+        "overall": {
+          "searches": 6397,
+          "ndcg": 0.2925630430869901,
+          "delta_vs_original": 0.01282112812701455,
+          "ci95_vs_original": [
+            0.008769483731469576,
+            0.017120099154504846
+          ]
+        },
+        "contact": {
+          "searches": 281,
+          "ndcg": 0.33876419830692894,
+          "delta_vs_original": 0.004836382599853706,
+          "ci95_vs_original": [
+            -0.014121753123396958,
+            0.025297454998211948
+          ]
+        },
+        "has_history": {
+          "searches": 5384,
+          "ndcg": 0.2951644247617489,
+          "delta_vs_original": 0.01296125407393578,
+          "ci95_vs_original": [
+            0.008309940887039931,
+            0.01774634350676341
+          ]
+        },
+        "no_history": {
+          "searches": 1013,
+          "ndcg": 0.27873694344542865,
+          "delta_vs_original": 0.012076371860258478,
+          "ci95_vs_original": [
+            0.0025435475013788657,
+            0.021004469485127842
+          ]
+        },
+        "all_items_new": {
+          "searches": 3476,
+          "ndcg": 0.3043472943861402,
+          "delta_vs_original": 0.009917805134432528,
+          "ci95_vs_original": [
+            0.003916442151773002,
+            0.01551185883291661
+          ]
+        }
+      }
+    }
+  }
+]

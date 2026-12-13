@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "ranker",
+    "block": "history",
+    "trees": 120
+  },
+  {
+    "kind": "regression",
+    "block": "history",
+    "trees": 120
+  }
+]

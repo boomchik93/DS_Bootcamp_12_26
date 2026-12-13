@@ -1,0 +1,44 @@
+[
+  {
+    "day": 3,
+    "train_days": [
+      0,
+      1
+    ],
+    "baseline": "pctr",
+    "searches": 5938,
+    "ndcg": 0.2620607044391585
+  },
+  {
+    "day": 3,
+    "train_days": [
+      0,
+      1
+    ],
+    "baseline": "word_coverage_pctr",
+    "searches": 5938,
+    "ndcg": 0.27172209846165757
+  },
+  {
+    "day": 4,
+    "train_days": [
+      0,
+      1,
+      2
+    ],
+    "baseline": "pctr",
+    "searches": 6397,
+    "ndcg": 0.2635636164993221
+  },
+  {
+    "day": 4,
+    "train_days": [
+      0,
+      1,
+      2
+    ],
+    "baseline": "word_coverage_pctr",
+    "searches": 6397,
+    "ndcg": 0.27160834998748207
+  }
+]
